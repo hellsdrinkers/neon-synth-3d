@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Synth Wave Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- 3D Background Container -->
+    <div id="canvas-container"></div>
+
+    <div class="ui-layer">
+        <header>
+            <h1>NEON SYNTH <span>3D</span></h1>
+            <p class="subtitle">WebGL Audio Synthesizer</p>
+        </header>
+
+        <div class="main-controls">
+            <button id="btn-power" class="btn power-off">POWER ON / PLAY SOUND</button>
+            <div class="global-settings">
+                <label>Wave Type: 
+                    <select id="onda">
+                        <option value="sine">Sine</option>
+                        <option value="square">Square</option>
+                        <option value="sawtooth">Sawtooth</option>
+                        <option value="triangle">Triangle</option>
+                    </select>
+                </label>
+                <label>Master Volume: <input type="range" id="master-vol" min="0" max="1" step="0.01" value="0.5"></label>
+            </div>
+        </div>
+
+        <!-- Mixer Console -->
+        <div class="mixer" id="mixer-board">
+            <!-- Gerado via JS -->
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Desenvolvido para Aula de IA | Atenção: Cuidado com o volume!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
